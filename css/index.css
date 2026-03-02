@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  background-image: url(../media/cairo.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50%;
+}
+
+.left,
+.right,
+.middle {
+  background-color: rgba(0, 0, 0, 0.178);
+  backdrop-filter: blur(10px);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 1rem;
+}
+
+.left {
+  width: 220px;
+  padding: 1rem;
+  max-height: 300px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+button {
+  background: linear-gradient(to right, #363d66, #4d42b6);
+  color: white;
+  padding: 0.4rem;
+  margin: 0.5rem 0;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  border: none;
+}
+
+.card1 {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 1rem 2rem;
+  text-align: center;
+  margin: 0.5rem;
+}
+
+@media (max-width: 1199px) {
+  #sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(15px);
+    padding: 1rem;
+    transition: 0.4s ease;
+    z-index: 999;
+    display: flex;
+  }
+
+  #sidebar.active {
+    left: 0;
+  }
+
+  #overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    display: none;
+    z-index: 998;
+  }
+
+  #overlay.active {
+    display: block;
+  }
+}
